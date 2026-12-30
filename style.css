@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#map {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: #1b1b1b;
+}
+
+/* Turns the light OpenStreetMap tiles into a dark map, so the red circles stand out. */
+.leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+}
+
+.info {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1000;
+    max-width: 270px;
+    padding: 12px 16px;
+    border-left: 4px solid #ff4d4d;
+    border-radius: 4px;
+    background: rgba(20, 20, 20, 0.88);
+    color: #f5f5f5;
+    font: 14px/1.45 system-ui, sans-serif;
+}
+
+.info h1 {
+    font-size: 20px;
+}
+
+.popup-title {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
